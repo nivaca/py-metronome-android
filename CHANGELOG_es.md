@@ -5,7 +5,7 @@ Los cambios de py-metronome para Android, la versión para Android de
 [GitHub](https://github.com/nivaca/py-metronome-android) y en
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
-## Sin publicar
+## 1.1 — 2026-11-29
 
 - Sigue sonando con la pantalla apagada o fuera de la app, con una
   notificación que muestra el tempo y los pulsos y tiene un botón Parar. El

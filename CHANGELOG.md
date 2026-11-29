@@ -5,7 +5,7 @@ All notable changes to py-metronome for Android, the Android version of
 [GitHub](https://github.com/nivaca/py-metronome-android) and
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
-## Unreleased
+## 1.1 — 2026-11-29
 
 - It keeps playing with the screen off or the app left, with a
   notification that shows the tempo and the beats and has a Stop button.
