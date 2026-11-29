@@ -1,0 +1,30 @@
+Categories:
+  - Multimedia
+  - Science & Education
+License: GPL-3.0-or-later
+AuthorName: Nicolas Vaughan
+AuthorEmail: nicolasvaughan@proton.me
+SourceCode: https://github.com/nivaca/py-metronome-android
+IssueTracker: https://github.com/nivaca/py-metronome-android/issues
+Changelog: https://github.com/nivaca/py-metronome-android/blob/HEAD/CHANGELOG.md
+
+AutoName: py-metronome
+
+RepoType: git
+Repo: https://github.com/nivaca/py-metronome-android.git
+Binaries: https://github.com/nivaca/py-metronome-android/releases/download/v%v/py-metronome-android-%v.apk
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+
+AllowedAPKSigningKeys: 9e81a007acfa401e009a6e220327aab17e0e9ba3a3718b7d2e17939d852a5cd7
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 1

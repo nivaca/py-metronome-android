@@ -1,0 +1,4 @@
+<resources>
+    <!-- el fondo del icono, el de py-metronome -->
+    <color name="launcher_background">#26394d</color>
+</resources>

@@ -1,0 +1,16 @@
+<p>py-metronome es un metrónomo con acentos, subdivisiones y tempo marcado a golpes. Es la versión para Android de py-metronome para el escritorio, con los mismos golpes: cada uno se pone en su muestra exacta dentro del sonido que va al altavoz, así que el tempo no se desvía a ninguna velocidad, y los dibujos muestran el pulso que se oye en ese momento, también con auriculares Bluetooth.</p>
+
+<ul>
+<li>El tempo de 20 a 300 BPM, con su nombre italiano; − y + de uno en uno (mantenidos, de diez en diez), una barra, o el número escrito.</li>
+<li>El tempo marcado a golpes: la mediana de los últimos golpes, para que uno desparejo no lo mueva.</li>
+<li>De 1 a 16 pulsos por compás, el primero acentuado o no, y el pulso en corcheas, tresillos o semicorcheas.</li>
+<li>Siete sonidos: madera, caja china, cencerro, claves, hi-hat, pitido y clic.</li>
+<li>El volumen, y un refuerzo de ×1,2 a ×3 para un cuarto ruidoso.</li>
+<li>Los pulsos del compás encendidos por turno, y una animación: el péndulo de un metrónomo mecánico, una pelota que rebota, un barrido, el progreso del compás, un destello o el gesto del director.</li>
+<li>Un ruido débil que mantiene despiertos los auriculares Bluetooth entre los golpes.</li>
+<li>Las teclas del escritorio con un teclado: el espacio, las flechas, Re Pág y Av Pág, T, P, V y D.</li>
+<li>La configuración de py-metronome, copiada a él e importada de él.</li>
+<li>En inglés y en español; en vertical y en horizontal, claro y oscuro.</li>
+</ul>
+
+<p>No pide ningún permiso, y no usa internet. Es software libre, bajo la Licencia Pública General de GNU, versión 3 o posterior.</p>

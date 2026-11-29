@@ -1,0 +1,28 @@
+# Registro de cambios
+
+Los cambios de py-metronome para Android, la versión para Android de
+[py-metronome](https://github.com/nivaca/py-metronome). El código está en
+[GitHub](https://github.com/nivaca/py-metronome-android) y en
+[Codeberg](https://codeberg.org/nivaca/py-metronome-android).
+
+## Sin publicar
+
+La primera versión: py-metronome 0.1.0 en Android.
+
+- La pista de golpes de py-metronome, escrita de nuevo en Kotlin: cada golpe
+  en su muestra exacta, sin deriva a ningún tempo, y un tempo nuevo contado
+  desde el último golpe oído.
+- El tempo de 20 a 300 BPM con su nombre italiano, el tempo marcado a
+  golpes, de 1 a 16 pulsos por compás, el acento y las subdivisiones en
+  corcheas, tresillos o semicorcheas.
+- Siete sonidos (madera, caja china, cencerro, claves, hi-hat, pitido,
+  clic), el volumen y su refuerzo.
+- Los pulsos del compás y una animación: el péndulo, una pelota que rebota,
+  un barrido, el progreso del compás, un destello o el gesto del director,
+  a tiempo con lo que se oye, también con auriculares Bluetooth.
+- El ruido débil que mantiene despiertos los auriculares Bluetooth; la
+  pantalla encendida mientras suena; la parada al desconectarse los
+  auriculares.
+- Las teclas del escritorio, con un teclado.
+- La configuración de py-metronome, copiada a él e importada de él.
+- En inglés y en español, en vertical y en horizontal.

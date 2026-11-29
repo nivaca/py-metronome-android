@@ -1,0 +1,16 @@
+<p>py-metronome is a metronome with accents, subdivisions and tap tempo. It is the Android version of py-metronome for the desktop, with the same clicks: each one is placed at its exact sample in the sound that goes to the speaker, so the tempo does not drift at any speed, and the drawings show the beat that is heard at that moment, also through Bluetooth headphones.</p>
+
+<ul>
+<li>The tempo from 20 to 300 BPM, with its Italian marking; − and + by 1 (held, by 10), a bar, or the number typed in.</li>
+<li>Tap tempo: the median of the last taps, so that one uneven tap does not move it.</li>
+<li>From 1 to 16 beats in a bar, the first one accented or not, and the beat in eighths, triplets or sixteenths.</li>
+<li>Seven sounds: wood, woodblock, cowbell, claves, hi-hat, beep and click.</li>
+<li>The volume, and a boost of ×1.2 to ×3 for a noisy room.</li>
+<li>The beats of the bar lit in turn, and an animation: the pendulum of a mechanical metronome, a bouncing ball, a sweep, the bar's progress, a flash, or a conductor's pattern.</li>
+<li>A faint noise that keeps Bluetooth headphones awake between the clicks.</li>
+<li>The keys of the desktop with a keyboard: Space, the arrows, Page Up and Page Down, T, P, V and D.</li>
+<li>The settings of py-metronome, copied to it and imported from it.</li>
+<li>In English and Spanish; portrait and landscape, light and dark.</li>
+</ul>
+
+<p>It needs no permission at all, and does not use the internet. It is free software, under the GNU General Public License, version 3 or later.</p>

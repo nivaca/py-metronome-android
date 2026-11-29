@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The texts of the window, in English; values-es/strings.xml has them in Spanish, with the words of
+     py-metronome's locale/es.xml. -->
+<resources>
+    <string name="app_name" translatable="false">py-metronome</string>
+    <string name="slower">Slower by 1 BPM (hold: 10)</string>
+    <string name="faster">Faster by 1 BPM (hold: 10)</string>
+    <string name="tempo">Tempo</string>
+    <string name="tempo_help">Touch the tempo to type it</string>
+    <string name="tempo_range">From %1$d to %2$d BPM.</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="tap">Tap</string>
+    <string name="tap_help">Tap with the beat a few times: the tempo is measured</string>
+    <string name="tap_again">tap again</string>
+    <string name="tapped">tapped: %1$d BPM</string>
+    <string name="bar_number">bar %1$d</string>
+    <string name="beats_in_bar">Beats in a bar</string>
+    <string name="fewer_beats">One beat fewer in the bar</string>
+    <string name="more_beats">One beat more in the bar</string>
+    <string name="subdivision">Subdivision</string>
+    <string name="sub_none">No subdivision</string>
+    <string name="sub_eighths">Eighths</string>
+    <string name="sub_triplets">Triplets</string>
+    <string name="sub_sixteenths">Sixteenths</string>
+    <string name="accent">Accent the first beat</string>
+    <string name="sound">Sound</string>
+    <string name="sound_wood">Wood</string>
+    <string name="sound_woodblock">Woodblock</string>
+    <string name="sound_cowbell">Cowbell</string>
+    <string name="sound_claves">Claves</string>
+    <string name="sound_hihat">Hi-hat</string>
+    <string name="sound_beep">Beep</string>
+    <string name="sound_click">Click</string>
+    <string name="volume">Volume</string>
+    <string name="percent">%1$d %%</string>
+    <string name="boost">Boost</string>
+    <string name="boost_help">Volume boost: the clicks times %1$s, louder (they may distort); the volume keeps its number. Settings changes how much</string>
+    <string name="distorts">(the loudest clicks are cut off: they may distort)</string>
+    <string name="animation">Animation</string>
+    <string name="anim_pendulum">Pendulum</string>
+    <string name="anim_ball">Bouncing ball</string>
+    <string name="anim_sweep">Sweep</string>
+    <string name="anim_progress">Bar progress</string>
+    <string name="anim_flash">Flash</string>
+    <string name="anim_conductor">Conductor</string>
+    <string name="anim_none">No animation</string>
+    <string name="show_beats">Show the beats</string>
+
+    <string name="menu_settings">Settings…</string>
+    <string name="menu_licences">Licences</string>
+    <string name="menu_about">About</string>
+
+    <string name="output">%1$d Hz</string>
+    <string name="cannot_open">Cannot open the output: %1$s</string>
+    <string name="unplugged">Stopped: the headphones were disconnected</string>
+
+    <string name="settings">Settings</string>
+    <string name="keep_awake">Keep Bluetooth headphones awake</string>
+    <string name="keep_awake_help">A very faint noise between the clicks, so that headphones that fall silent in silence do not swallow them</string>
+    <string name="volume_boost">Volume boost</string>
+    <string name="volume_boost_help">How much Boost, beside the volume, multiplies the clicks</string>
+    <string name="keep_screen_on">Keep the screen on while it plays</string>
+    <string name="keep_screen_on_help">The metronome stops when the app is left or the screen goes off</string>
+    <string name="language">Language</string>
+    <string name="language_system">The system\'s</string>
+    <string name="export_settings">Copy the settings (py-metronome\'s settings.json)</string>
+    <string name="import_settings">Import settings…</string>
+    <string name="import_help">Paste the contents of py-metronome\'s settings.json (on the desktop, ~/.config/py-metronome/settings.json). What is missing or wrong keeps its default.</string>
+    <string name="copied">The settings were copied to the clipboard</string>
+    <string name="imported">Settings imported</string>
+
+    <string name="about_title">About py-metronome</string>
+    <string name="version">version %1$s</string>
+    <string name="about_text">A metronome with accents, subdivisions and tap tempo. The Android version of py-metronome.</string>
+    <string name="licence">GNU General Public License, version 3 or later.</string>
+    <string name="licences">Licences</string>
+</resources>
