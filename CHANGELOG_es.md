@@ -5,7 +5,7 @@ Los cambios de py-metronome para Android, la versión para Android de
 [GitHub](https://github.com/nivaca/py-metronome-android) y en
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
-## Sin publicar
+## 1.0 — 2026-11-29
 
 La primera versión: py-metronome 0.1.0 en Android.
 
