@@ -52,6 +52,12 @@
     <string name="output">%1$d Hz</string>
     <string name="cannot_open">No se puede abrir la salida: %1$s</string>
     <string name="unplugged">Parado: se desconectaron los auriculares</string>
+    <string name="notification_title">py-metronome está sonando</string>
+    <string name="notification_channel">Sonando</string>
+    <plurals name="beats">
+        <item quantity="one">%1$d pulso</item>
+        <item quantity="other">%1$d pulsos</item>
+    </plurals>
 
     <string name="settings">Ajustes</string>
     <string name="keep_awake">Mantener despiertos los auriculares Bluetooth</string>
@@ -59,7 +65,9 @@
     <string name="volume_boost">Refuerzo del volumen</string>
     <string name="volume_boost_help">Por cuánto multiplica los golpes el Refuerzo, junto al volumen</string>
     <string name="keep_screen_on">Mantener la pantalla encendida mientras suena</string>
-    <string name="keep_screen_on_help">El metrónomo se detiene al salir de la app o al apagarse la pantalla</string>
+    <string name="keep_screen_on_help">Mientras se ve la ventana; con la pantalla apagada, sigue sonando si el ajuste siguiente lo permite</string>
+    <string name="play_in_background">Seguir sonando con la pantalla apagada o fuera de la app</string>
+    <string name="play_in_background_help">Una notificación muestra el tempo y para los golpes. Sin esto, el metrónomo se detiene al salir de la app o al apagarse la pantalla</string>
     <string name="language">Idioma</string>
     <string name="language_system">El del sistema</string>
     <string name="export_settings">Copiar la configuración (el settings.json de py-metronome)</string>

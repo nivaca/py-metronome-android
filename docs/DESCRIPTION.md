@@ -9,7 +9,7 @@ of py-metronome were translated into Kotlin, and the window was written
 again for a phone; the current one is 1.0. It follows in everything the
 Android version of py-tuner, made a few days before, from which it took its
 build, its release and the shape of its window. Here I explain how it was
-made, in six stages.
+made, in seven stages.
 
 py-metronome for Android is free software, under the GNU General Public
 License, version 3 or later. It carries only the Kotlin standard library
@@ -125,13 +125,13 @@ the same as py-tuner's with its microphone: it plays while its window is
 seen and stops when it is left. It stops in `onStop`, not in `onPause`, so
 that it goes on in split screen beside a score, where the window is seen
 without the focus. Playing with the screen off would need a foreground
-service with its notification; that can come later if it is missed. Instead,
-the screen stays on while it plays, which can be turned off in Settings.
+service with its notification; that came in 1.1 (stage 7). Instead, the
+screen stays on while it plays, which can be turned off in Settings.
 
 It also stops when the headphones are disconnected, as music players do:
 otherwise the clicks of a practice with headphones would suddenly come out
-of the speaker. It asks for no permission at all, and the volume keys of
-the phone move the volume of media, which is that of the clicks.
+of the speaker. Version 1.0 asks for no permission at all, and the volume
+keys of the phone move the volume of media, which is that of the clicks.
 
 
 5. The settings
@@ -169,6 +169,42 @@ app is that of py-metronome, its pyramid and pendulum without the square
 behind them, as Android's adaptive icons want.
 
 
+
+7. Playing with the screen off
+------------------------------
+
+Once 1.0 was out, the first thing missed was what stage 4 had left for
+later: a metronome that goes on while the phone lies on the music stand
+with its screen off, or while another app shows the score. For that,
+version 1.1 moved the playing out of the window. `Engine.kt` holds the one
+`Player` of the app, which the window starts, stops and gives its settings
+to, and `MetronomeService.kt` is a foreground service of the media-playback
+kind, started with the clicks and stopped with them. It shows a
+notification with the tempo, its marking and the beats in a bar, and a
+Stop button, and it holds a partial wake lock, so that the processor does
+not sleep and the thread that writes the clicks is never late; Android's
+own mixer would keep it awake too, but not every phone promises that. The
+window is now only a view of what plays: when it comes back, it asks the
+engine whether the clicks go on, and it is told when they stop elsewhere,
+from the notification or because the headphones were disconnected. The
+receiver of that event moved to the service, since the window may be gone.
+Swiping the app away from the recent ones stops it, as one would expect of
+a metronome, and so does the system if it closes the service.
+
+The old behaviour stays as a setting, Keep playing with the screen off or
+the app left, on by default: without it, the window stops the clicks in
+`onStop`, as in 1.0. On Android 13 and later a notification needs a
+permission, asked for once, the first time the metronome plays; refused,
+the clicks play on all the same, and Android still lists the service among
+the running ones. In the emulator the notification did not appear when the
+permission was granted after the service had posted it, since Android does
+not show again what was posted before; the window now posts it again as
+soon as the permission is given.
+
+The same version made Tap larger and gave it a row of its own, under Start
+and in the middle, where a thumb finds it without looking.
+
+
 Testing
 -------
 
@@ -198,13 +234,18 @@ The app was also run in Android's emulator (Android 16, a phone of
 1080 × 2400): the window in portrait and landscape, light and dark, in
 English and Spanish; the clicks started, the pendulum and the beats
 following them, and each animation shown in turn with the P key; the phone
-turned while it played, with the same audio track going on; and the track
-stopped and released when the app was left. The emulator has no speaker to
+turned while it played, with the same audio track going on; and, in 1.0,
+the track stopped and released when the app was left. For 1.1, the clicks
+went on with the screen off, the audio track running and the wake lock
+held; the permission was asked for on the first start; the notification
+appeared with its text once it was allowed; and its Stop button ended the
+service and released the track, and the window, opened again, showed
+Start. The emulator has no speaker to
 hear: how the clicks sound on a phone, and whether the drawings fall with
 them through its speaker and through Bluetooth headphones, was left for a
 trial on a real phone.
 
 Without the texts of `LICENSES/`, the documentation and Gradle's wrapper,
-py-metronome for Android has 52 files of its own (code, layouts, texts,
-build files, the store texts, tests and tools) with about 5,500 lines:
-1,880 of Kotlin in the app, 610 in its tests and 2,140 in the tools.
+py-metronome for Android has 58 files of its own (code, layouts, texts,
+build files, the store texts, tests and tools) with about 5,750 lines:
+2,080 of Kotlin in the app, 610 in its tests and 2,140 in the tools.

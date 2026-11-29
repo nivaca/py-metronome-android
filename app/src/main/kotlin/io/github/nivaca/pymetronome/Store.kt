@@ -26,8 +26,9 @@ object Store {
         put("keep_awake", s.keepAwake)
         put("show_beats", s.showBeats)
         put("animation", s.animation)
-        // la de la app sola
+        // las de la app sola
         put("keep_screen_on", s.keepScreenOn)
+        put("play_in_background", s.playInBackground)
     }
 
     /** The settings in TEXT, each value that is missing or wrong at its default. */
@@ -52,6 +53,7 @@ object Store {
             boostFactor = Settings.BOOSTS.firstOrNull { Math.abs(it - factor) < 1e-9 } ?: factor,
             keepAwake = bool("keep_awake", d.keepAwake), showBeats = bool("show_beats", d.showBeats),
             animation = str("animation", d.animation), keepScreenOn = bool("keep_screen_on", d.keepScreenOn),
+            playInBackground = bool("play_in_background", d.playInBackground),
         ).validated()
     }
 }

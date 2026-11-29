@@ -7,10 +7,11 @@
 <li>Siete sonidos: madera, caja china, cencerro, claves, hi-hat, pitido y clic.</li>
 <li>El volumen, y un refuerzo de ×1,2 a ×3 para un cuarto ruidoso.</li>
 <li>Los pulsos del compás encendidos por turno, y una animación: el péndulo de un metrónomo mecánico, una pelota que rebota, un barrido, el progreso del compás, un destello o el gesto del director.</li>
+<li>Sigue sonando con la pantalla apagada o fuera de la app, con una notificación para pararlo.</li>
 <li>Un ruido débil que mantiene despiertos los auriculares Bluetooth entre los golpes.</li>
 <li>Las teclas del escritorio con un teclado: el espacio, las flechas, Re Pág y Av Pág, T, P, V y D.</li>
 <li>La configuración de py-metronome, copiada a él e importada de él.</li>
 <li>En inglés y en español; en vertical y en horizontal, claro y oscuro.</li>
 </ul>
 
-<p>No pide ningún permiso, y no usa internet. Es software libre, bajo la Licencia Pública General de GNU, versión 3 o posterior.</p>
+<p>El único permiso que pide es el de mostrar esa notificación, y no usa internet. Es software libre, bajo la Licencia Pública General de GNU, versión 3 o posterior.</p>

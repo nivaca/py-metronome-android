@@ -20,7 +20,9 @@ Bluetooth, que retrasan el sonido una fracción de segundo.
 Instalación
 -----------
 
-Pide Android 10 o posterior. No pide ningún permiso (no usa internet). El
+Pide Android 10 o posterior. El único permiso que pide, en Android 13 y
+posteriores, es el de mostrar su notificación mientras suena, que se puede
+negar; no usa internet. El
 APK firmado de cada versión está en las publicaciones, en
 [GitHub](https://github.com/nivaca/py-metronome-android/releases) y
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android/releases).
@@ -73,10 +75,12 @@ Qué hace
 - Un ruido muy débil entre los golpes mantiene despiertos los auriculares
   Bluetooth, que de otro modo se apagan en el silencio y se tragan los
   primeros golpes; se puede quitar en Ajustes.
-- La pantalla sigue encendida mientras suena (también se puede quitar).
-  Suena mientras su ventana se ve, también a pantalla partida, y se detiene
-  al dejarla, y al desconectarse los auriculares, para que los golpes no
-  salgan de pronto por el altavoz.
+- Sigue sonando con la pantalla apagada o fuera de la app, con una
+  notificación que muestra el tempo y tiene un botón Parar; en Ajustes se
+  le puede pedir que pare al dejarla. Se detiene al desconectarse los
+  auriculares, para que los golpes no salgan de pronto por el altavoz, y al
+  quitar la app de las recientes. Mientras se ve su ventana, la pantalla
+  sigue encendida (también se puede quitar).
 - Con un teclado, las teclas del escritorio: el espacio empieza y para, ←
   → cambian el tempo, Av Pág / Re Pág de diez en diez, ↓ ↑ el volumen, T
   marca, P pasa a la siguiente animación, V enciende o apaga el refuerzo y D

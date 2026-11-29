@@ -54,6 +54,12 @@
     <string name="output">%1$d Hz</string>
     <string name="cannot_open">Cannot open the output: %1$s</string>
     <string name="unplugged">Stopped: the headphones were disconnected</string>
+    <string name="notification_title">py-metronome is playing</string>
+    <string name="notification_channel">Playing</string>
+    <plurals name="beats">
+        <item quantity="one">%1$d beat</item>
+        <item quantity="other">%1$d beats</item>
+    </plurals>
 
     <string name="settings">Settings</string>
     <string name="keep_awake">Keep Bluetooth headphones awake</string>
@@ -61,7 +67,9 @@
     <string name="volume_boost">Volume boost</string>
     <string name="volume_boost_help">How much Boost, beside the volume, multiplies the clicks</string>
     <string name="keep_screen_on">Keep the screen on while it plays</string>
-    <string name="keep_screen_on_help">The metronome stops when the app is left or the screen goes off</string>
+    <string name="keep_screen_on_help">While the window is seen; with the screen off, it plays on if the next setting allows it</string>
+    <string name="play_in_background">Keep playing with the screen off or the app left</string>
+    <string name="play_in_background_help">A notification shows the tempo and stops the clicks. Without this, the metronome stops when the app is left or the screen goes off</string>
     <string name="language">Language</string>
     <string name="language_system">The system\'s</string>
     <string name="export_settings">Copy the settings (py-metronome\'s settings.json)</string>

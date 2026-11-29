@@ -20,8 +20,9 @@ which delay the sound by a fraction of a second.
 Installing
 ----------
 
-It needs Android 10 or later. It asks for no permission at all (it does not
-use the internet). The signed APK of each version is in the releases, on
+It needs Android 10 or later. The only permission it asks for, on Android 13
+and later, is to show its notification while it plays, which can be
+refused; it does not use the internet. The signed APK of each version is in the releases, on
 [GitHub](https://github.com/nivaca/py-metronome-android/releases) and
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android/releases).
 
@@ -47,7 +48,8 @@ What it does
 - The tempo from 20 to 300 BPM, with its Italian marking (Largo, Andante,
   Allegro...): − and + change it by 1 (held, by 10), the bar moves it
   freely, and a touch on the number lets you type it.
-- Tap tempo: touch Tap with the beat a few times. The tempo is the median
+- Tap tempo: touch Tap, the large button under Start, with the beat a few
+  times. The tempo is the median
   of the last intervals, so one uneven tap does not move it, and a pause of
   two seconds begins a new count. The tap counts when the finger comes
   down, not when it lifts.
@@ -71,10 +73,13 @@ What it does
 - A very faint noise between the clicks keeps Bluetooth headphones awake,
   which otherwise fall silent in silence and swallow the first clicks; it
   can be turned off in Settings.
-- The screen stays on while it plays (this too can be turned off). It
-  plays while its window is seen, also in split screen, and stops when you
-  leave it, and when the headphones are disconnected, so that the clicks
-  do not suddenly come out of the speaker.
+- It keeps playing with the screen off or the app left, with a
+  notification that shows the tempo and has a Stop button; in Settings it
+  can be told to stop when you leave it instead. It stops when the
+  headphones are disconnected, so that the clicks do not suddenly come out
+  of the speaker, and when the app is swiped away from the recent ones.
+  While its window is seen, the screen stays on (this too can be turned
+  off).
 - With a keyboard, the keys of the desktop: Space starts and stops, ← →
   change the tempo, Page Down / Page Up by ten, ↓ ↑ the volume, T taps, P
   goes to the next animation, V turns the boost on or off and D shows or

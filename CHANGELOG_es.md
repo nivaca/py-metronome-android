@@ -5,6 +5,20 @@ Los cambios de py-metronome para Android, la versión para Android de
 [GitHub](https://github.com/nivaca/py-metronome-android) y en
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
+## Sin publicar
+
+- Sigue sonando con la pantalla apagada o fuera de la app, con una
+  notificación que muestra el tempo y los pulsos y tiene un botón Parar. El
+  procesador se mantiene despierto mientras suena, para que ningún golpe
+  llegue tarde. Sigue parando al desconectarse los auriculares, y ahora
+  también al quitar la app de las recientes. Ajustes > Seguir sonando con
+  la pantalla apagada o fuera de la app (encendido por omisión) devuelve el
+  comportamiento anterior, que lo detenía al salir de la app.
+- En Android 13 y posteriores pide una vez, la primera vez que suena,
+  permiso para mostrar esa notificación; si se niega, suena igual.
+- Marcar es más grande, y tiene una fila propia debajo de Empezar, en el
+  centro.
+
 ## 1.0 — 2026-11-29
 
 La primera versión: py-metronome 0.1.0 en Android.

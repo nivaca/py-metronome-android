@@ -8,18 +8,17 @@
  * golpe siguiente.
  *
  * Con un teclado, valen las teclas del escritorio: espacio, las flechas,
- * Re Pág y Av Pág, y T, P, V, D. El metrónomo suena mientras la ventana se
- * ve (también a pantalla partida) y se detiene al dejarla.
+ * Re Pág y Av Pág, y T, P, V, D. Lo que suena es de Engine y de su servicio,
+ * no de la ventana: sigue sonando con la pantalla apagada o fuera de la app,
+ * salvo que en Ajustes se pida que pare al dejarla, como en la versión 1.0.
  */
 package io.github.nivaca.pymetronome
 
+import android.Manifest
 import android.app.Activity
 import android.app.AlertDialog
-import android.content.BroadcastReceiver
-import android.content.Context
-import android.content.Intent
-import android.content.IntentFilter
 import android.content.SharedPreferences
+import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.media.AudioManager
 import android.os.Build
@@ -83,11 +82,9 @@ class MainActivity : Activity() {
 
     var s = Settings()
         private set
-    private var player: Player? = null
     private val tapper = TapTempo()
     private var loading = false
     private var framing = false
-    private var receiving = false
 
     val comma: Boolean get() = resources.configuration.locales[0].language == "es"
 
@@ -132,15 +129,20 @@ class MainActivity : Activity() {
 
     override fun onStart() {
         super.onStart()
+        // Lo que pasó mientras la ventana no se veía: los golpes parados desde la notificación, o los auriculares
+        Engine.listener = { runOnUiThread { showPlaying() } }
+        showPlaying()
         framing = true
         Choreographer.getInstance().postFrameCallback(frame)
     }
 
     override fun onStop() {
-        // (onStop y no onPause: a pantalla partida, la ventana sin el foco sigue sonando)
         framing = false
         Choreographer.getInstance().removeFrameCallback(frame)
-        stopPlaying()
+        Engine.listener = null
+        // Sin el ajuste de seguir sonando, para al dejar la ventana (onStop y no onPause: a pantalla partida,
+        // la ventana sin el foco sigue sonando)
+        if (!s.playInBackground && !isChangingConfigurations) Engine.stop(this)
         super.onStop()
     }
 
@@ -266,7 +268,7 @@ class MainActivity : Activity() {
         s = v
         loadControls(v)
         prefs.edit().putString("settings", Store.toJson(v).toString()).apply()
-        player?.configure(v)
+        Engine.configure(this, v)
         invalidateOptionsMenu()
     }
 
@@ -360,53 +362,48 @@ class MainActivity : Activity() {
 
     // --- el sonido
 
-    val playing: Boolean get() = player != null
+    val playing: Boolean get() = Engine.playing
 
     private fun toggle() {
-        if (playing) stopPlaying() else startPlaying()
+        if (playing) Engine.stop(this) else startPlaying()
     }
 
     private fun startPlaying() {
-        if (player != null) return
-        val p = Player(s)
         try {
-            p.start()
+            Engine.start(this, s)
         } catch (e: Exception) {
-            p.stop()
             statusText.text = getString(R.string.cannot_open, e.message ?: e.javaClass.simpleName)
             return
         }
-        player = p
-        statusText.text = getString(R.string.output, p.rate)
-        // Si se desconectan los auriculares, para: que los golpes no salgan de pronto por el altavoz
-        registerReceiver(noisy, IntentFilter(AudioManager.ACTION_AUDIO_BECOMING_NOISY))
-        receiving = true
-        showPlaying()
+        Engine.player?.let { statusText.text = getString(R.string.output, it.rate) }
+        askNotifications()
     }
 
-    private fun stopPlaying() {
-        player?.stop()
-        player = null
-        if (receiving) {
-            unregisterReceiver(noisy)
-            receiving = false
-        }
-        showPlaying()
+    /** On Android 13 and later, the notification of the clicks (with its Stop) needs a permission: it is asked
+     * for once, the first time the metronome plays; without it, the clicks play on all the same. */
+    private fun askNotifications() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU || !s.playInBackground) return
+        if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) == PackageManager.PERMISSION_GRANTED) return
+        if (prefs.getBoolean("asked_notifications", false)) return
+        prefs.edit().putBoolean("asked_notifications", true).apply()
+        requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), 1)
     }
 
-    private val noisy = object : BroadcastReceiver() {
-        override fun onReceive(context: Context, intent: Intent) {
-            if (intent.action == AudioManager.ACTION_AUDIO_BECOMING_NOISY && playing) {
-                stopPlaying()
-                statusText.text = getString(R.string.unplugged)
-            }
-        }
+    override fun onRequestPermissionsResult(code: Int, permissions: Array<out String>, results: IntArray) {
+        super.onRequestPermissionsResult(code, permissions, results)
+        // La notificación se puso antes del permiso, y Android no la muestra: se pone de nuevo
+        if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED && playing) MetronomeService.refresh(this, s)
     }
 
     /** The button, the screen kept on, and the drawings at rest once stopped. */
     private fun showPlaying() {
         playButton.text = getString(if (playing) R.string.stop else R.string.start)
         keepScreen()
+        // (por qué paró sola, si fue así: se dice una vez)
+        if (Engine.stopReason != 0) {
+            statusText.text = getString(Engine.stopReason)
+            Engine.stopReason = 0
+        }
         if (!playing) {
             beatView.show(null, 0.0)
             animationView.show(null, 0.0)
@@ -430,9 +427,14 @@ class MainActivity : Activity() {
     }
 
     private fun tick() {
-        val p = player ?: return
+        val p = Engine.player
+        // (parada en otra parte: el botón y los dibujos se ponen al día)
+        if (p == null) {
+            if (playButton.text != getString(R.string.start)) showPlaying()
+            return
+        }
         p.error?.let {
-            stopPlaying()
+            Engine.stop(this)
             statusText.text = getString(R.string.cannot_open, it)
             return
         }

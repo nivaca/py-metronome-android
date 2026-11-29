@@ -7,10 +7,11 @@
 <li>Seven sounds: wood, woodblock, cowbell, claves, hi-hat, beep and click.</li>
 <li>The volume, and a boost of ×1.2 to ×3 for a noisy room.</li>
 <li>The beats of the bar lit in turn, and an animation: the pendulum of a mechanical metronome, a bouncing ball, a sweep, the bar's progress, a flash, or a conductor's pattern.</li>
+<li>It plays on with the screen off or the app left, with a notification to stop it.</li>
 <li>A faint noise that keeps Bluetooth headphones awake between the clicks.</li>
 <li>The keys of the desktop with a keyboard: Space, the arrows, Page Up and Page Down, T, P, V and D.</li>
 <li>The settings of py-metronome, copied to it and imported from it.</li>
 <li>In English and Spanish; portrait and landscape, light and dark.</li>
 </ul>
 
-<p>It needs no permission at all, and does not use the internet. It is free software, under the GNU General Public License, version 3 or later.</p>
+<p>The only permission it asks for is to show that notification, and it does not use the internet. It is free software, under the GNU General Public License, version 3 or later.</p>

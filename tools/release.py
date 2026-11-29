@@ -282,8 +282,8 @@ py-metronome is a metronome with accents, subdivisions and tap tempo, \
 seven sounds and an animated pendulum (or a bouncing ball, a sweep, the \
 bar's progress, a flash or a conductor's pattern). This is the Android \
 version of [py-metronome](https://github.com/nivaca/py-metronome), with the \
-same clicks. It needs Android 10 or newer, and no permission at all (no \
-internet).
+same clicks, and it plays on with the screen off. It needs Android 10 or \
+newer; it asks only to show its notification, and does not use the internet.
 
 What is new in {name}:
 

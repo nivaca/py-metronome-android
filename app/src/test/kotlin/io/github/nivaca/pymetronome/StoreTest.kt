@@ -30,8 +30,10 @@ class StoreTest {
     @Test fun roundTrip() {
         val s = Settings(bpm = 72, beats = 7, subdivision = 3, accent = false, sound = "click", volume = 0.35,
             boost = true, boostFactor = 2.5, keepAwake = false, showBeats = false, animation = "conductor",
-            keepScreenOn = false)
+            keepScreenOn = false, playInBackground = false)
         assertEquals(s, Store.fromJson(Store.toJson(s).toString()))
+        // (lo de la app sola, con sus valores de fábrica si el archivo es del escritorio)
+        assertTrue(Store.fromJson("""{"bpm": 80}""").playInBackground)
     }
 
     @Test fun readsTheDesktopsFile() {

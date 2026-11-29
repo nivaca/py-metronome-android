@@ -28,6 +28,7 @@ data class Settings(
     val animation: String = "pendulum",
     // los de la app sola
     val keepScreenOn: Boolean = true,
+    val playInBackground: Boolean = true,
 ) {
     companion object {
         const val MAX_BEATS = 16
@@ -57,6 +58,7 @@ data class Settings(
             showBeats = showBeats,
             animation = if (animation in ANIMATIONS) animation else good.animation,
             keepScreenOn = keepScreenOn,
+            playInBackground = playInBackground,
         )
     }
 

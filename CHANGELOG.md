@@ -5,6 +5,19 @@ All notable changes to py-metronome for Android, the Android version of
 [GitHub](https://github.com/nivaca/py-metronome-android) and
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
+## Unreleased
+
+- It keeps playing with the screen off or the app left, with a
+  notification that shows the tempo and the beats and has a Stop button.
+  The processor is kept awake while it plays, so that no click is late.
+  It still stops when the headphones are disconnected, and now also when
+  the app is swiped away from the recent ones. Settings > Keep playing with
+  the screen off or the app left (on by default) brings back the former
+  behaviour, which stopped it on leaving the app.
+- On Android 13 and later, it asks once, the first time it plays, to show
+  that notification; refused, it plays on all the same.
+- Tap is larger, and has a row of its own under Start, in the middle.
+
 ## 1.0 — 2026-11-29
 
 The first version: py-metronome 0.1.0 on Android.

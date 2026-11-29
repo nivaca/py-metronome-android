@@ -89,6 +89,8 @@ object Dialogs {
 
         val screen = check(col, str(R.string.keep_screen_on), s.keepScreenOn)
         help(col, str(R.string.keep_screen_on_help))
+        val background = check(col, str(R.string.play_in_background), s.playInBackground)
+        help(col, str(R.string.play_in_background_help))
 
         // El idioma de esta app sola (Android 13 y posteriores); antes, el del sistema
         var languageBox: Spinner? = null
@@ -124,7 +126,7 @@ object Dialogs {
         dialog = AlertDialog.Builder(activity).setTitle(R.string.settings).setView(scroll)
             .setPositiveButton(android.R.string.ok) { _, _ ->
                 apply(s.copy(keepAwake = awake.isChecked, boostFactor = Settings.BOOSTS[factor.selectedItemPosition],
-                    keepScreenOn = screen.isChecked))
+                    keepScreenOn = screen.isChecked, playInBackground = background.isChecked))
                 languageBox?.let { box ->
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                         val code = codes[box.selectedItemPosition]
@@ -157,6 +159,8 @@ object Dialogs {
                 apply(imported.copy(
                     keepScreenOn = if (json?.has("keep_screen_on") == true) imported.keepScreenOn
                     else activity.s.keepScreenOn,
+                    playInBackground = if (json?.has("play_in_background") == true) imported.playInBackground
+                    else activity.s.playInBackground,
                 ))
                 Toast.makeText(activity, R.string.imported, Toast.LENGTH_SHORT).show()
             }
