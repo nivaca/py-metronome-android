@@ -1,0 +1,1 @@
+• Un ícono nuevo, el mismo de py-metronome 0.1.1: un péndulo detenido en un extremo de su vaivén, con un fantasma tenue en el otro, y debajo cuatro pulsos, el primero acentuado. Su versión de un solo color sigue los íconos temáticos de Android 13 y posteriores, y la notificación también lo muestra.

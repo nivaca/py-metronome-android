@@ -1,0 +1,1 @@
+• A new icon, the same as py-metronome 0.1.1's: a pendulum caught at one end of its swing, with a faint ghost at the other end, and under it four beats, the first one accented. Its one-colour version follows the themed icons of Android 13 and later, and the notification shows it too.

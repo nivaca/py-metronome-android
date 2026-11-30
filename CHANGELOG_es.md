@@ -5,7 +5,7 @@ Los cambios de py-metronome para Android, la versión para Android de
 [GitHub](https://github.com/nivaca/py-metronome-android) y en
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
-## Sin publicar
+## 1.2 — 2026-11-30
 
 - Un ícono nuevo, el mismo de py-metronome 0.1.1: un péndulo detenido en un
   extremo de su vaivén, con un fantasma tenue en el otro, y debajo cuatro
