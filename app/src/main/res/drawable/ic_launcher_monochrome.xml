@@ -1,0 +1,15 @@
+<!-- El icono en un solo color, para los iconos temáticos de Android 13: el mismo dibujo, el fantasma y el arco
+     más tenues (Android toma solo la opacidad). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
+    android:viewportWidth="256" android:viewportHeight="256">
+    <group android:scaleX="0.62" android:scaleY="0.62" android:pivotX="128" android:pivotY="128">
+        <group android:translateY="-20">
+            <path android:strokeColor="#FFFFFFFF" android:strokeAlpha="0.4" android:strokeWidth="10"
+                android:strokeLineCap="round" android:pathData="M62,86A96,96 0 0 1 194,86M128,176L70,96" />
+            <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round"
+                android:pathData="M128,176L186,96" />
+            <path android:fillColor="#FFFFFFFF"
+                android:pathData="M148,125a17,17 0 1,0 34,0a17,17 0 1,0 -34,0zM116,176a12,12 0 1,0 24,0a12,12 0 1,0 -24,0zM63,214a11,11 0 1,0 22,0a11,11 0 1,0 -22,0zM102,214a8,8 0 1,0 16,0a8,8 0 1,0 -16,0zM138,214a8,8 0 1,0 16,0a8,8 0 1,0 -16,0zM174,214a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z" />
+        </group>
+    </group>
+</vector>

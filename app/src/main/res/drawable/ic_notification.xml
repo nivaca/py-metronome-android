@@ -1,9 +1,11 @@
-<!-- El icono de la notificación: la pirámide del metrónomo con su péndulo, en un solo color, como pide la
-     barra de estado. -->
+<!-- El icono de la notificación: el del programa en un solo color, como pide la barra de estado: el arco, el
+     péndulo con su peso y su eje, y los cuatro pulsos (sin el fantasma, que a ese tamaño se pierde). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp"
     android:viewportWidth="256" android:viewportHeight="256">
-    <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
-        android:pathData="M100,40H156L196,212H60Z M108,56L80,176H176L148,56Z" />
-    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round"
-        android:pathData="M128,176L162,80" />
+    <group android:translateY="-12">
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="16" android:strokeLineCap="round"
+            android:pathData="M50,84A104,104 0 0 1 206,84M128,178L190,92" />
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M144,128a24,24 0 1,0 48,0a24,24 0 1,0 -48,0zM112,178a16,16 0 1,0 32,0a16,16 0 1,0 -32,0zM50,232a17,17 0 1,0 34,0a17,17 0 1,0 -34,0zM100,232a12,12 0 1,0 24,0a12,12 0 1,0 -24,0zM144,232a12,12 0 1,0 24,0a12,12 0 1,0 -24,0zM188,232a12,12 0 1,0 24,0a12,12 0 1,0 -24,0z" />
+    </group>
 </vector>

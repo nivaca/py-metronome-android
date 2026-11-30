@@ -5,6 +5,13 @@ All notable changes to py-metronome for Android, the Android version of
 [GitHub](https://github.com/nivaca/py-metronome-android) and
 [Codeberg](https://codeberg.org/nivaca/py-metronome-android).
 
+## Unreleased
+
+- A new icon, the same as py-metronome 0.1.1's: a pendulum caught at one
+  end of its swing, with a faint ghost at the other end, and under it four
+  beats, the first one accented. Its one-colour version follows the
+  themed icons of Android 13 and later, and the notification shows it too.
+
 ## 1.1 — 2026-11-29
 
 - It keeps playing with the screen off or the app left, with a

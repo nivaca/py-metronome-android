@@ -165,8 +165,12 @@ version, signs the tag, builds the APK from it, writes and signs
 `SHA256SUMS`, checks every signature with only the public key, and only
 then publishes on GitHub and Codeberg, in the own F-Droid repository and on
 Zenodo. The store texts and the icon are in `fastlane/`; the icon of the
-app is that of py-metronome, its pyramid and pendulum without the square
-behind them, as Android's adaptive icons want.
+app is that of py-metronome without the square behind it, as Android's
+adaptive icons want: since 1.2, a pendulum at one end of its swing, its
+ghost at the other and four beats, which replaced a pyramid that was a
+thin triangle at the size of a launcher.  A one-colour version, with the
+ghost fainter, serves the themed icons, and the notification has its own,
+heavier lines.
 
 
 
