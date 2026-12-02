@@ -6,7 +6,7 @@ tempo, on an Android phone. Nicolas Vaughan made it in November 2026, as
 the Android version of py-metronome 0.1.0, his metronome for the desktop
 (Python, NumPy and Qt), made the same month: the click track and the sounds
 of py-metronome were translated into Kotlin, and the window was written
-again for a phone; the current one is 1.2. It follows in everything the
+again for a phone; the current one is 1.3. It follows in everything the
 Android version of py-tuner, made a few days before, from which it took its
 build, its release and the shape of its window. Here I explain how it was
 made, in eight stages.
