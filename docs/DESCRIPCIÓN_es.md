@@ -52,6 +52,6 @@ Es software libre, bajo la Licencia Pública General de GNU, versión 3 o poster
 
 ## Ambiente
 
-Fue desarrollado en noviembre de 2026 en Fedora Linux, con el SDK de Android, Gradle y su emulador. El código está en GitHub (https://github.com/nivaca/py-metronome-android) y en Codeberg (https://codeberg.org/nivaca/py-metronome-android), y cada versión publica allí su APK firmado, con su firma OpenPGP, `SHA256SUMS` y la clave pública; también está en el repositorio de F-Droid del autor (https://nivaca.codeberg.page/fdroid/repo) y se puede seguir con Obtainium. Se instala abriendo el APK en el teléfono, y se compila con `./gradlew assembleRelease` o, para probarlo, `./gradlew installDebug`.
+Fue desarrollado en noviembre de 2026 en Fedora Linux, con el SDK de Android, Gradle y su emulador. El código está en GitHub (https://github.com/nivaca/py-metronome-android), y cada versión publica allí su APK firmado, con su firma OpenPGP, `SHA256SUMS` y la clave pública; también está en el repositorio de F-Droid del autor (https://nivaca.codeberg.page/fdroid/repo) y se puede seguir con Obtainium. Se instala abriendo el APK en el teléfono, y se compila con `./gradlew assembleRelease` o, para probarlo, `./gradlew installDebug`.
 
 La configuración se guarda en las preferencias de la app, como el mismo JSON del `settings.json` de py-metronome (en el escritorio, `~/.config/py-metronome/settings.json`). El autor, Nicolas Vaughan, recibe comentarios en nicolasvaughan@proton.me.

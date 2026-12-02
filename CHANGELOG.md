@@ -2,8 +2,12 @@
 
 All notable changes to py-metronome for Android, the Android version of
 [py-metronome](https://github.com/nivaca/py-metronome). The source is on
-[GitHub](https://github.com/nivaca/py-metronome-android) and
-[Codeberg](https://codeberg.org/nivaca/py-metronome-android).
+[GitHub](https://github.com/nivaca/py-metronome-android).
+
+## Unreleased
+
+- The source and the releases are on GitHub only; the Codeberg repository
+  is no longer kept up to date (the F-Droid repository stays where it is).
 
 ## 1.2 — 2026-11-30
 
