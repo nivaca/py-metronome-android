@@ -6,7 +6,7 @@ py-metronome para Android es un metrónomo con acentos, subdivisiones y tempo ma
 
 Lo primero era que el tempo fuera exacto: cada golpe en su muestra, sin que se acumule error a ningún tempo, de 20 a 300 BPM, y un tempo nuevo contado desde el último golpe oído. Lo segundo, que lo que se ve caiga con lo que se oye, también con auriculares Bluetooth, que retrasan el sonido. Debía tener lo mismo que el escritorio ofrece en su ventana: el nombre italiano del tempo, el tempo marcado a golpes, de 1 a 16 pulsos por compás, el acento, las subdivisiones en corcheas, tresillos y semicorcheas, los siete sonidos, el volumen y su refuerzo, los pulsos del compás y las seis animaciones, y el ruido débil que mantiene despiertos los auriculares. La interfaz debía hacerse para el dedo, girar con el teléfono y hablar inglés y español.
 
-Del escritorio quedan fuera la interfaz de la terminal, la línea de órdenes (con sus archivos WAV y su cuenta de compases) y la elección de la tarjeta de sonido. A cambio, la configuración pasa de ida y vuelta a la de py-metronome, y desde la versión 1.1 el metrónomo sigue sonando con la pantalla apagada o fuera de la app, que es lo que se espera de él en un atril.
+Del escritorio quedan fuera la interfaz de la terminal, la línea de comandos (con sus archivos WAV y su cuenta de compases) y la elección de la tarjeta de sonido. A cambio, la configuración pasa de ida y vuelta a la de py-metronome, y desde la versión 1.1 el metrónomo sigue sonando con la pantalla apagada o fuera de la app, que es lo que se espera de él en un atril.
 
 ## Diseño
 

@@ -93,7 +93,7 @@ Qué hace
   en Android 13 y posteriores). En vertical y en horizontal, claro y oscuro.
 
 Lo que py-metronome tiene y esta versión no: la interfaz de la terminal, la
-línea de órdenes (con sus archivos WAV y su cuenta de compases) y la
+línea de comandos (con sus archivos WAV y su cuenta de compases) y la
 elección de la tarjeta de sonido (el teléfono manda el sonido adonde toca).
 
 
