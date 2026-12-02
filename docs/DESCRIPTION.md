@@ -9,7 +9,7 @@ of py-metronome were translated into Kotlin, and the window was written
 again for a phone; the current one is 1.2. It follows in everything the
 Android version of py-tuner, made a few days before, from which it took its
 build, its release and the shape of its window. Here I explain how it was
-made, in seven stages.
+made, in eight stages.
 
 py-metronome for Android is free software, under the GNU General Public
 License, version 3 or later. It carries only the Kotlin standard library
@@ -163,9 +163,9 @@ and copies it to `dist/`, with an OpenPGP signature made with the same key
 as py-metronome's packages. `tools/release.py` runs the tests, raises the
 version, signs the tag, builds the APK from it, writes and signs
 `SHA256SUMS`, checks every signature with only the public key, and only
-then publishes on GitHub and Codeberg, in the own F-Droid repository and on
-Zenodo. The store texts and the icon are in `fastlane/`; the icon of the
-app is that of py-metronome without the square behind it, as Android's
+then publishes on GitHub, in the own F-Droid repository and on Zenodo.
+The store texts and the icon are in `fastlane/`; the icon of the app is
+that of py-metronome without the square behind it, as Android's
 adaptive icons want: since 1.2, a pendulum at one end of its swing, its
 ghost at the other and four beats, which replaced a pyramid that was a
 thin triangle at the size of a launcher.  A one-colour version, with the
@@ -207,6 +207,19 @@ soon as the permission is given.
 
 The same version made Tap larger and gave it a row of its own, under Start
 and in the middle, where a thumb finds it without looking.
+
+
+8. GitHub only
+--------------
+
+I stopped using Codeberg for my programs. From 1.3 the source and the
+releases of the app are on GitHub alone, and the copy on Codeberg is no
+longer kept up to date. The release script lost its Codeberg steps, which
+made a second release there with `tea`, and the README, the About dialog,
+the documents and the credits name GitHub only. The own F-Droid repository
+did not move: it is still served from Codeberg's pages, at
+`https://nivaca.codeberg.page/fdroid/repo`, and each release still puts its
+APK there, so nothing changes for whoever added it to F-Droid.
 
 
 Testing
@@ -251,5 +264,5 @@ trial on a real phone.
 
 Without the texts of `LICENSES/`, the documentation and Gradle's wrapper,
 py-metronome for Android has 58 files of its own (code, layouts, texts,
-build files, the store texts, tests and tools) with about 5,750 lines:
-2,080 of Kotlin in the app, 610 in its tests and 2,140 in the tools.
+build files, the store texts, tests and tools) with about 5,700 lines:
+2,080 of Kotlin in the app, 610 in its tests and 2,090 in the tools.
