@@ -4,6 +4,13 @@ Los cambios de py-metronome para Android, la versión para Android de
 [py-metronome](https://github.com/nivaca/py-metronome). El código está en
 [GitHub](https://github.com/nivaca/py-metronome-android).
 
+## Sin publicar
+
+- El guion de publicación (`tools/release.py`) pone la etiqueta con
+  nicolasvaughan@proton.me, la dirección de la clave de firma, como la de
+  quien etiqueta, para que GitHub la muestre como verificada; los commits
+  conservan la suya.
+
 ## 1.3 — 2026-12-01
 
 - El código y las versiones están solo en GitHub; el repositorio de Codeberg
