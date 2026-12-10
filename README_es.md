@@ -17,6 +17,15 @@ altavoz y cuándo, y muestra el pulso de ese momento, también con auriculares
 Bluetooth, que retrasan el sonido una fracción de segundo.
 
 
+Capturas de pantalla
+--------------------
+
+<p>
+<a href="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="200" alt="120 BPM, sonando"></a>
+<a href="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png"><img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="200" alt="Un tempo marcado a golpes en 3/4 con corcheas, en el tema oscuro"></a>
+</p>
+
+
 Instalación
 -----------
 
@@ -166,8 +175,9 @@ correrlo otra vez publica lo que falte.
 F-Droid
 -------
 
-La descripción, el icono y las notas de cada versión para F-Droid están en
-`fastlane/metadata/android/` (en inglés y en español). La receta de
+La descripción, el icono, las capturas y las notas de cada versión para
+F-Droid están en `fastlane/metadata/android/` (en inglés y en español;
+las capturas, en inglés). La receta de
 compilación para el repositorio de F-Droid es
 `fdroid/io.github.nivaca.pymetronome.yml`: compila la etiqueta `vVERSIÓN` desde
 la carpeta `app` y encuentra las versiones nuevas por sus etiquetas.
