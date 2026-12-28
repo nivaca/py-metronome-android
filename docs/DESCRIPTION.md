@@ -225,7 +225,7 @@ APK there, so nothing changes for whoever added it to F-Droid.
 Testing
 -------
 
-There are 45 tests in Kotlin, run on the JVM, and 20 in Python. The first
+There are 45 tests in Kotlin, run on the JVM, and 28 in Python. The first
 ones are those of py-metronome, translated: the click track without drift
 after two thousand beats at four tempi and two sample rates, the same track
 whatever the size of the blocks, each click at its sample with silence
@@ -264,5 +264,5 @@ trial on a real phone.
 
 Without the texts of `LICENSES/`, the documentation and Gradle's wrapper,
 py-metronome for Android has 58 files of its own (code, layouts, texts,
-build files, the store texts, tests and tools) with about 5,700 lines:
-2,080 of Kotlin in the app, 610 in its tests and 2,090 in the tools.
+build files, the store texts, tests and tools) with about 5,850 lines:
+2,080 of Kotlin in the app, 610 in its tests and 2,240 in the tools.
