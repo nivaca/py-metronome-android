@@ -21,6 +21,8 @@ Los cambios de py-metronome para Android, la versión para Android de
 - El guion de publicación (`tools/release.py`) pone la etiqueta con
   la dirección de la clave de firma como la de quien etiqueta, para que
   GitHub la muestre como verificada.
+- La documentación, revisada en español y en inglés, con comillas “ ” en
+  español.
 
 ## 1.3 — 2026-12-01
 

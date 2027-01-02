@@ -2,7 +2,7 @@
 /*
  * Los diálogos de la ventana: los ajustes menos frecuentes (como el diálogo
  * de ajustes de py-metronome), la configuración de ida y vuelta con el
- * escritorio, las licencias y el «Acerca de».
+ * escritorio, las licencias y el “Acerca de”.
  *
  * Lo que en el escritorio es una ayuda emergente aquí va escrito debajo de
  * cada control, en letra pequeña: un dedo no se posa encima.

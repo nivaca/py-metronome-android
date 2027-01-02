@@ -217,9 +217,10 @@ releases of the app are on GitHub alone, and the copy on Codeberg is no
 longer kept up to date. The release script lost its Codeberg steps, which
 made a second release there with `tea`, and the README, the About dialog,
 the documents and the credits name GitHub only. The own F-Droid repository
-did not move: it is still served from Codeberg's pages, at
-`https://nivaca.codeberg.page/fdroid/repo`, and each release still puts its
-APK there, so nothing changes for whoever added it to F-Droid.
+did not move: it was still served from Codeberg's pages, and each release
+went on putting its APK there. At the end of December 2026 it moved to
+GitHub Pages as well, to `https://nicolasvaughan.org/fdroid/repo`, with the
+same key; whoever had the old address has to add the new one.
 
 
 Testing
@@ -247,20 +248,19 @@ settings, and that the licences of the app and of the documents agree. The
 tests in Python check the tools of the release (`tools/zenodo.py`).
 `tools/test.sh` runs the two kinds at once.
 
-The app was also run in Android's emulator (Android 16, a phone of
-1080 × 2400): the window in portrait and landscape, light and dark, in
-English and Spanish; the clicks started, the pendulum and the beats
-following them, and each animation shown in turn with the P key; the phone
-turned while it played, with the same audio track going on; and, in 1.0,
-the track stopped and released when the app was left. For 1.1, the clicks
-went on with the screen off, the audio track running and the wake lock
-held; the permission was asked for on the first start; the notification
-appeared with its text once it was allowed; and its Stop button ended the
-service and released the track, and the window, opened again, showed
-Start. The emulator has no speaker to
-hear: how the clicks sound on a phone, and whether the drawings fall with
-them through its speaker and through Bluetooth headphones, was left for a
-trial on a real phone.
+The app was also run in Android's emulator (Android 16, a phone of 1080 ×
+2400): the window in portrait and landscape, light and dark, in English and
+Spanish; the clicks started, the pendulum and the beats following them, and
+each animation shown in turn with the P key; the phone turned while it
+played, with the same audio track going on; and, in 1.0, the track stopped
+and released when the app was left. For 1.1, the clicks went on with the
+screen off, the audio track running and the wake lock held; the permission
+was asked for on the first start; the notification appeared with its text
+once it was allowed; and its Stop button ended the service and released the
+track, and the window, opened again, showed Start. The emulator has no
+speaker to hear: how the clicks sound on a phone, and whether the drawings
+fall with them through its speaker and through Bluetooth headphones, was
+left for a trial on a real phone.
 
 Without the texts of `LICENSES/`, the documentation and Gradle's wrapper,
 py-metronome for Android has 58 files of its own (code, layouts, texts,
