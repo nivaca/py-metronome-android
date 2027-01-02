@@ -1,4 +1,4 @@
-# py-metronome para Android 1.3: descripción
+# py-metronome para Android 1.4: descripción
 
 ## Análisis
 

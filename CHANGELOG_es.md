@@ -4,7 +4,7 @@ Los cambios de py-metronome para Android, la versión para Android de
 [py-metronome](https://github.com/nivaca/py-metronome). El código está en
 [GitHub](https://github.com/nivaca/py-metronome-android).
 
-## Sin publicar
+## 1.4 — 2027-01-01
 
 - El repositorio de F-Droid está ahora en
   `https://nicolasvaughan.org/fdroid/repo`, en GitHub Pages; la dirección
